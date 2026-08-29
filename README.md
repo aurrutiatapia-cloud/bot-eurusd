@@ -1,0 +1,2 @@
+# bot-eurusd
+unbotparadormirtranquilo
